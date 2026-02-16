@@ -1,3 +1,7 @@
+# Checkout
+![IMG_8571](https://github.com/user-attachments/assets/439f783e-9972-47ae-ba4a-6c26f9a2a319)
+
+
 # We ♥ Web met Susan Lau
 
 ## Dynamic web stuff.
