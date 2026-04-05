@@ -25,3 +25,5 @@
 23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix - 😅
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen - 😔p
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection - 😅
+
+Ik snap nu hoe NodeJS, Express en Liquid samenwerken en hoe data van een route en via een API naar een view gaat en uiteindelijk HTML wordt die een gebruiker kan zien. Dingen zoals query parameters, filtering van data en het werken met forms en POST requests heb ik nu meer onder de knie en kan ik toepassen op toekomstige opdrachten.
