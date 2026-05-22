@@ -1,0 +1,1 @@
+Creatief UI en UX is zijn focus. Ik heb niet veel geleerd, maar wel inspiratie opgedaan.
