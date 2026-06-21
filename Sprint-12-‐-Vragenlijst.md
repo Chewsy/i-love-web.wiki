@@ -24,3 +24,6 @@ Vragenlijst blok 4
 1. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen - 🤓
 1. Ik kan scroll-driven animations inzetten om de UI beter te maken - 🤓
 1. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS - 🤓
+
+# Reflectie
+In blok 4 ben ik gegroeid in het gebruik maken van FETCH en POST, de responses debuggen en parsen van de data. Ook ben ik gegroeid in het samenwerken met anderen, gebruik maken van pull requests en het oplossen van merge conflicten. Ik heb veel lessen gevolgd over progressive enhancement en mij er over ingelezen, maar heb het niet genoeg kunnen toepassen om daar zelfverzekerd mee aan de slag kunnen gaan. Ook zou ik meer willen oefenen met het uitvoeren en verbeteren van mijn projecten met doormiddel van performance audits. In blok 4 heb ik het meest met Jasin gewerkt omdat ik voor elke opdrachtegever bij hem in het groepje zat. Samenwerking met Jasin ging goed, hij hielp mij met mijn zwakke punten en vice versa.
