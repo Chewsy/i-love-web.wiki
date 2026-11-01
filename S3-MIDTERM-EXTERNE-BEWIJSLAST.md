@@ -1,6 +1,7 @@
 # 3.5.1 Volgt aangeboden internationale ontwikkelingen in het vakgebied en maakt onder begeleiding keuzes over eigen ontwikkeling.
 * Refactoring UI
 * Eloquent JavaScript
+* Blogs/podcasts in RSS feed
 * Performance.now() 2025 maar vermelding mocht, stond niet bij welk jaar :)
 
 # 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
